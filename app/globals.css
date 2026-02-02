@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap");
+
+:root {
+  --background: #ffffff;
+  --foreground: #1f2933;
+  --sage-50: #eef3ec;
+  --sage-100: #e4ece2;
+  --sage-200: #d1ddcd;
+  --sage-300: #b7c7b2;
+  --sage-400: #91ab97;
+  --sage-500: #6e9076;
+  --sage-600: #56755f;
+  --sage-700: #415946;
+  --sage-800: #2f3f33;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@keyframes soft-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes click-bounce {
+  0% {
+    transform: translateY(0);
+  }
+  35% {
+    transform: translateY(-2px);
+  }
+  70% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-1px);
+  }
+}
+
+.soft-fade-in {
+  animation: soft-fade-in 700ms ease-out both;
+}
+
+a,
+button {
+  transition: transform 200ms ease-out;
+}
+
+a:hover,
+button:hover {
+  animation: click-bounce 250ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .soft-fade-in {
+    animation: none;
+  }
+  a:hover,
+  button:hover {
+    animation: none;
+  }
+}
+
+@layer base {
+  h1 {
+    @apply text-3xl md:text-5xl font-medium tracking-tight text-slate-900;
+  }
+  h2 {
+    @apply text-2xl md:text-3xl font-medium tracking-tight text-slate-900;
+  }
+  h3 {
+    @apply text-lg md:text-xl font-medium text-slate-900;
+  }
+  p {
+    @apply text-sm md:text-base leading-relaxed text-slate-700;
+  }
+  small {
+    @apply text-xs md:text-sm text-slate-500;
+  }
+}
