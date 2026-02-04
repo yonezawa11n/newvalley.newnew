@@ -86,7 +86,9 @@ export default function ServiceCards() {
           {services.map((service, index) => (
             <div
               key={service.href}
-              ref={(el) => (cardRefs.current[index] = el)}
+              ref={(el) => {
+                cardRefs.current[index] = el;
+              }}
               className={`transition-all duration-700 ${
                 visibleCards[index]
                   ? "opacity-100 translate-y-0"
