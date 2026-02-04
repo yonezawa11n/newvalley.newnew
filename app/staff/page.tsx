@@ -3,7 +3,6 @@ import StaffMetrics from "@/components/site/sections/StaffMetrics";
 import StaffBackground from "@/components/site/sections/StaffBackground";
 import StaffCards from "@/components/site/sections/StaffCards";
 import StaffVoices from "@/components/site/sections/StaffVoices";
-import StaffStories from "@/components/site/sections/StaffStories";
 
 export default function StaffPage() {
   return (
@@ -20,7 +19,6 @@ export default function StaffPage() {
       <StaffBackground />
       <StaffMetrics />
       <StaffVoices />
-      <StaffStories />
     </main>
   );
 }

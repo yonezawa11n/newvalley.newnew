@@ -7,6 +7,15 @@ type FacilityPageProps = {
   params: { slug: string };
 };
 
+function getInstagramEmbedUrl(url?: string) {
+  if (!url) return null;
+  const match = url.match(/instagram\.com\/(reel|p)\/([A-Za-z0-9_-]+)/i);
+  if (match) {
+    return `https://www.instagram.com/${match[1]}/${match[2]}/embed`;
+  }
+  return url;
+}
+
 export function generateStaticParams() {
   return facilities.map((facility) => ({ slug: facility.slug }));
 }
@@ -22,6 +31,9 @@ export default function FacilityPage({ params }: FacilityPageProps) {
   const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
     facility.address
   )}`;
+  const instagramEmbeds = (facility.instagramVideoUrls ?? [])
+    .map((url) => getInstagramEmbedUrl(url))
+    .filter((url): url is string => Boolean(url));
 
   return (
     <main className="bg-sage-50">
@@ -31,63 +43,92 @@ export default function FacilityPage({ params }: FacilityPageProps) {
         lead={facility.description}
         image={facility.image}
         imageAlt={facility.name}
-        imageFooter={
-          !!snsLinks.length && (
-            <div className="flex flex-wrap gap-2">
-              {snsLinks.map((item) => {
-                const isInstagram = item.label.toLowerCase().includes("instagram");
-                return (
-                  <a
-                    key={item.label}
-                    href={item.url}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-2 rounded-lg border border-sage-200 bg-white px-2.5 py-2 text-xs font-medium text-sage-700 hover:text-sage-800"
-                  >
-                    <span className="inline-flex items-center justify-center w-7 h-7 rounded-md bg-sage-50 text-sage-700">
-                      {isInstagram ? (
-                        <svg
-                          width="14"
-                          height="14"
-                          viewBox="0 0 24 24"
-                          fill="none"
-                          stroke="currentColor"
-                          strokeWidth="1.5"
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          aria-hidden="true"
-                        >
-                          <rect x="3" y="3" width="18" height="18" rx="5" />
-                          <circle cx="12" cy="12" r="4" />
-                          <circle cx="17" cy="7" r="1" />
-                        </svg>
-                      ) : (
-                        <svg
-                          width="14"
-                          height="14"
-                          viewBox="0 0 24 24"
-                          fill="none"
-                          stroke="currentColor"
-                          strokeWidth="1.5"
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          aria-hidden="true"
-                        >
-                          <path d="M15 7h3a2 2 0 0 1 2 2v3" />
-                          <path d="M9 17H6a2 2 0 0 1-2-2v-3" />
-                          <path d="M8 12l8-8" />
-                        </svg>
-                      )}
-                    </span>
-                    {item.label} ここをクリック
-                  </a>
-                );
-              })}
-            </div>
-          )
-        }
-      />
+      >
+        {!!snsLinks.length && (
+          <div className="flex flex-wrap gap-2">
+            {snsLinks.map((item) => {
+              const isInstagram = item.label.toLowerCase().includes("instagram");
+              return (
+                <a
+                  key={item.label}
+                  href={item.url}
+                  target="_blank"
+                  rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-lg border border-sage-200 bg-white px-2.5 py-2 text-xs font-medium text-sage-700 hover:text-sage-800"
+                >
+                  {item.label} ここをクリック
+                  <span className="inline-flex items-center justify-center w-6 h-6 rounded-md bg-sage-50 text-sage-700">
+                    {isInstagram ? (
+                      <svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="1.5"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        aria-hidden="true"
+                      >
+                        <rect x="3" y="3" width="18" height="18" rx="5" />
+                        <circle cx="12" cy="12" r="4" />
+                        <circle cx="17" cy="7" r="1" />
+                      </svg>
+                    ) : (
+                      <svg
+                        width="14"
+                        height="14"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="1.5"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path d="M15 7h3a2 2 0 0 1 2 2v3" />
+                        <path d="M9 17H6a2 2 0 0 1-2-2v-3" />
+                        <path d="M8 12l8-8" />
+                      </svg>
+                    )}
+                  </span>
+                </a>
+              );
+            })}
+          </div>
+        )}
+      </PageHero>
 
+      {!!instagramEmbeds.length && (
+        <Section
+          eyebrow="Instagram"
+          title="施設紹介動画"
+          lead="日々の雰囲気が伝わる動画をご覧ください。"
+          className="bg-white"
+        >
+          <div
+            className={`grid gap-6 ${
+              instagramEmbeds.length > 1 ? "md:grid-cols-2" : ""
+            }`}
+          >
+            {instagramEmbeds.map((embedUrl, index) => (
+              <div
+                key={`${embedUrl}-${index}`}
+                className="overflow-hidden rounded-xl border border-sage-100 bg-white shadow-[0_1px_8px_rgba(0,0,0,0.04)]"
+              >
+                <iframe
+                  src={embedUrl}
+                  title={`${facility.name}のInstagram動画 ${index + 1}`}
+                  className="w-full h-[520px]"
+                  loading="lazy"
+                  allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                  allowFullScreen
+                />
+              </div>
+            ))}
+          </div>
+        </Section>
+      )}
       <Section
         eyebrow="Overview"
         title="概要"
@@ -129,9 +170,9 @@ export default function FacilityPage({ params }: FacilityPageProps) {
       </Section>
 
       <Section
-        eyebrow="Gallery"
-        title="ギャラリー"
-        lead="施設の雰囲気が伝わる写真をご覧ください。"
+        eyebrow="Staff"
+        title="スタッフ紹介"
+        lead="現場で働くスタッフの雰囲気をご紹介します。"
         className="bg-white"
       >
         <div className="grid gap-6 md:grid-cols-3">

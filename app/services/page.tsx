@@ -23,7 +23,8 @@ export default function ServicesPage() {
         <div className="space-y-10">
           {services.map((service) => (
             <div
-              key={service.title}
+              key={service.slug}
+              id={service.slug}
               className="group grid lg:grid-cols-[0.9fr_1.1fr] gap-8 items-center bg-sage-50/70 rounded-xl p-6 md:p-8 shadow-[0_1px_8px_rgba(0,0,0,0.05)]"
             >
               {/* TODO: ここを実際の写真URLに差し替え */}

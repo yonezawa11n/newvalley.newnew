@@ -30,7 +30,7 @@ export default function HomeStaff() {
         <div>
           {/* TODO: ここを実際の写真URLに差し替え */}
           <img
-            src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1600&q=80"
+            src="/images/staff/staff-hero.jpg"
             alt="スタッフのチームワーク"
             className="w-full h-[300px] md:h-[360px] object-cover rounded-xl"
           />

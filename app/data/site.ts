@@ -1,4 +1,5 @@
 export type Service = {
+  slug: string;
   title: string;
   summary: string;
   detail: string;
@@ -13,6 +14,7 @@ export type Facility = {
   description: string;
   image: string;
   gallery: string[];
+  instagramVideoUrls?: string[];
   features: string[];
   capacity: string;
   address: string;
@@ -24,6 +26,7 @@ export type Facility = {
 
 export const services: Service[] = [
   {
+    slug: "visiting-care",
     title: "訪問介護",
     summary:
       "「サービスはあなた自身」を合言葉に、\n障害特化のプロとして人生に寄り添います。",
@@ -33,6 +36,7 @@ export const services: Service[] = [
     // TODO: ここを実際の写真URLに差し替え
   },
   {
+    slug: "day-service",
     title: "放課後等デイサービス",
     summary: "子どもたちの放課後に、安心できる居場所を。",
     detail:
@@ -41,6 +45,7 @@ export const services: Service[] = [
     // TODO: ここを実際の写真URLに差し替え
   },
   {
+    slug: "consultation",
     title: "相談支援事業「えみたす」",
     summary:
       "指定児童相談支援事業所「えみたす」を運営しています。",
@@ -50,6 +55,7 @@ export const services: Service[] = [
     // TODO: ここを実際の写真URLに差し替え
   },
   {
+    slug: "xmobile",
     title: "エックスモバイル大和桜ヶ丘駅前店",
     summary: "小田急江ノ島線桜ヶ丘駅東口徒歩15秒の携帯ショップです。",
     detail:
@@ -85,8 +91,12 @@ export const facilities: Facility[] = [
     sns: [
       {
         label: "Instagram",
-        url: "https://www.instagram.com/march2623244?igsh=MWtoanhqemM3dTVmZA==",
+        url: "https://www.instagram.com/march2623244?igsh=YzJyMjJocWZranBn",
       },
+    ],
+    instagramVideoUrls: [
+      "https://www.instagram.com/reel/DSHud8ZD92I/?igsh=MnJjcHpoaGExNnk1",
+      "https://www.instagram.com/reel/DThvZwOj3jK/?igsh=MW1kZGJ1anc2NHY3OQ==",
     ],
     mapEmbedUrl:
       "https://www.google.com/maps?q=〒242-0021%20神奈川県大和市中央1丁目7-20%20伊波ビル1F&output=embed",
@@ -116,8 +126,12 @@ export const facilities: Facility[] = [
     sns: [
       {
         label: "Instagram",
-        url: "https://www.instagram.com/ma_chi.machida?igsh=NW4zcnYwYWIxZDcw",
+        url: "https://www.instagram.com/ma_chi.machida?igsh=Y2tua3U2eTR5d3Zh",
       },
+    ],
+    instagramVideoUrls: [
+      "https://www.instagram.com/reel/DTzw-YZj28A/?igsh=MmYwYWRkdjVvb3po",
+      "https://www.instagram.com/reel/DS2FTqoj7Yx/?igsh=MTFkaDcxZTg4aGVtZA==",
     ],
     mapEmbedUrl:
       "https://www.google.com/maps?q=〒194-0012%20東京都町田市金森3-23-1-1F&output=embed",
@@ -147,8 +161,12 @@ export const facilities: Facility[] = [
     sns: [
       {
         label: "Instagram",
-        url: "https://www.instagram.com/nv.biyondo?igsh=MWJwM2NydmZkYmZjZA==",
+        url: "https://www.instagram.com/nv.biyondo?igsh=dW9pcHpwdWtqczB0",
       },
+    ],
+    instagramVideoUrls: [
+      "https://www.instagram.com/reel/DSZpLjUj3pW/?igsh=MWo5bXNmaDNxc3Q5ZQ==",
+      "https://www.instagram.com/reel/DUFkkYuDyXH/?igsh=MW5hb3AxNGU5cmRrNg==",
     ],
     mapEmbedUrl:
       "https://www.google.com/maps?q=〒242-0023%20神奈川県大和市渋谷5-19-6&output=embed",
@@ -172,6 +190,12 @@ export const facilities: Facility[] = [
       "〒194-0012 東京都町田市金森3-23-1-2F（放課後デイ「マーチ町田」の2階）",
     phone: "046-206-7238",
     hours: "要お問い合わせ",
+    sns: [
+      {
+        label: "Instagram",
+        url: "https://www.instagram.com/shougai_houmon_courage?igsh=Z284c3VuZHNuenRh",
+      },
+    ],
     mapEmbedUrl:
       "https://www.google.com/maps?q=〒194-0012%20東京都町田市金森3-23-1-2F&output=embed",
   },
@@ -213,7 +237,16 @@ export const facilities: Facility[] = [
     address: "〒242-0024 神奈川県大和市福田5523-1（本社同所）",
     phone: "090-4750-2609",
     hours: "10:00 - 18:00（火・金定休）",
-    sns: [],
+    sns: [
+      {
+        label: "Instagram",
+        url: "https://www.instagram.com/xmobile.sakuragaoka?igsh=ZTNiZTljaWxqbDBz",
+      },
+    ],
+    instagramVideoUrls: [
+      "https://www.instagram.com/reel/DN74hCLEupe/?igsh=MWtkNXA0eW44cXZ5bA==",
+      "https://www.instagram.com/reel/DR6gEZ2kQ6r/?igsh=MXhpM2M3bThiNzB0bg==",
+    ],
     mapEmbedUrl:
       "https://www.google.com/maps?q=〒242-0024%20神奈川県大和市福田5523-1&output=embed",
   },

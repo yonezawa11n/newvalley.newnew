@@ -33,8 +33,8 @@ export default function PageHero({
                 </p>
               )}
               <h1 className="mt-3">{title}</h1>
+              {children && <div className="mt-3">{children}</div>}
               <p className="mt-5 text-base md:text-lg text-slate-600">{lead}</p>
-              {children && <div className="mt-4">{children}</div>}
             </div>
             <div className="relative">
               {/* TODO: ここを実際の写真URLに差し替え */}

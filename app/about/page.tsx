@@ -26,7 +26,7 @@ export default function AboutPage() {
         eyebrow="About"
         title="法人について"
         lead="障害福祉を主軸に、地域の暮らしを支える事業を展開しています。"
-        image="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80"
+        image="/images/about/hero.jpg"
         imageAlt="穏やかな空間のイメージ"
       />
 
@@ -50,7 +50,7 @@ export default function AboutPage() {
           <div>
             {/* TODO: ここを実際の写真URLに差し替え */}
             <img
-              src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1600&q=80"
+              src="/images/about/about.jpg"
               alt="くつろぎの空間"
               className="w-full h-[260px] md:h-[320px] object-cover rounded-lg"
             />
@@ -75,7 +75,7 @@ export default function AboutPage() {
           <div>
             {/* TODO: ここを実際の写真URLに差し替え */}
             <img
-              src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=80"
+              src="/images/about/philosophy.jpg"
               alt="私たちの姿勢を表すイメージ"
               className="w-full h-[220px] md:h-[280px] object-cover rounded-lg"
             />
@@ -96,7 +96,7 @@ export default function AboutPage() {
           <div>
             {/* TODO: ここを実際の写真URLに差し替え */}
             <img
-              src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1600&q=80"
+              src="/images/about/staff.jpg"
               alt="従業員を支える環境のイメージ"
               className="w-full h-[220px] md:h-[280px] object-cover rounded-lg"
             />
@@ -115,7 +115,7 @@ export default function AboutPage() {
           <div>
             {/* TODO: ここを実際の写真URLに差し替え */}
             <img
-              src="https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?auto=format&fit=crop&w=1600&q=80"
+              src="/images/about/customers.jpg"
               alt="お客様に寄り添うイメージ"
               className="w-full h-[220px] md:h-[280px] object-cover rounded-lg"
             />
