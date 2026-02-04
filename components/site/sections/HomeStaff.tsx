@@ -28,12 +28,17 @@ export default function HomeStaff() {
     >
       <div className="grid lg:grid-cols-[0.9fr_1.1fr] gap-10 items-center">
         <div>
-          {/* TODO: ここを実際の写真URLに差し替え */}
-          <img
-            src="/images/staff/staff-hero.jpg"
-            alt="スタッフのチームワーク"
-            className="w-full h-[300px] md:h-[360px] object-cover rounded-xl"
-          />
+          <a
+            href="/staff"
+            className="block"
+            aria-label="スタッフ紹介ページへ移動"
+          >
+            <img
+              src="/images/staff/staff-hero.jpg"
+              alt="スタッフのチームワーク"
+              className="w-full h-[300px] md:h-[360px] object-cover rounded-xl"
+            />
+          </a>
         </div>
         <div className="space-y-6">
           {staffHighlights.map((staff) => (
