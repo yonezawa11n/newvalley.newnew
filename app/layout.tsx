@@ -4,9 +4,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "株式会社NewValley | こころに寄り添う福祉",
+  title: "株式会社NewValley｜障害福祉・放課後等デイ・訪問介護",
   description:
-    "北欧の穏やかさを感じる空間で、地域とともに歩む福祉事業の株式会社NewValley公式サイト。",
+    "株式会社NewValleyは、神奈川県を中心に放課後等デイサービス・訪問介護・相談支援など障害福祉事業を展開しています。",
 };
 
 export default function RootLayout({
