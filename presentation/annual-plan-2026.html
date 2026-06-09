@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NewValleyグループ 年間採用広報戦略 2026-2027</title>
+<style>
+  :root {
+    --navy: #0f3460;
+    --navy-light: #16213e;
+    --red: #e94560;
+    --red-light: #ff6b81;
+    --gray: #f5f7fa;
+    --gray-mid: #e0e5ec;
+    --text: #1a1a2e;
+    --text-sub: #5a6a8a;
+    --white: #ffffff;
+    --q1: #3b82f6;
+    --q2: #10b981;
+    --q3: #f59e0b;
+    --q4: #8b5cf6;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Hiragino Sans', 'Meiryo', 'Noto Sans JP', sans-serif;
+    background: #eef1f7;
+    color: var(--text);
+    line-height: 1.6;
+  }
+
+  /* ======= HERO ======= */
+  .hero {
+    background: linear-gradient(135deg, #0f3460 0%, #16213e 60%, #1a1a2e 100%);
+    color: white;
+    padding: 64px 48px 56px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 320px; height: 320px;
+    background: radial-gradient(circle, rgba(233,69,96,0.18) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -80px; left: 30%;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(59,130,246,0.1) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+  .hero-badge {
+    display: inline-block;
+    background: rgba(233,69,96,0.2);
+    border: 1px solid rgba(233,69,96,0.5);
+    color: #ff8fa3;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    padding: 4px 14px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+  }
+  .hero h1 {
+    font-size: 42px;
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 12px;
+  }
+  .hero h1 span { color: var(--red); }
+  .hero-sub {
+    font-size: 16px;
+    color: #a8b2d8;
+    margin-bottom: 32px;
+  }
+  .hero-stats {
+    display: flex;
+    gap: 32px;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 1;
+  }
+  .stat-card {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 12px;
+    padding: 16px 24px;
+    min-width: 140px;
+  }
+  .stat-card .num { font-size: 28px; font-weight: 900; color: var(--red); }
+  .stat-card .label { font-size: 12px; color: #8892b0; margin-top: 2px; }
+
+  /* ======= CONTAINER ======= */
+  .container { max-width: 1200px; margin: 0 auto; padding: 48px 32px; }
+
+  /* ======= SECTION TITLE ======= */
+  .section-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .section-title .num {
+    background: var(--navy);
+    color: white;
+    font-size: 12px;
+    font-weight: 800;
+    width: 28px; height: 28px;
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .section-title h2 {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--navy);
+  }
+  .section-title .line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(to right, var(--navy), transparent);
+    border-radius: 1px;
+  }
+
+  /* ======= CONCEPT ======= */
+  .concept-box {
+    background: linear-gradient(135deg, var(--navy) 0%, #1a2f5a 100%);
+    border-radius: 16px;
+    padding: 32px 40px;
+    color: white;
+    margin-bottom: 20px;
+    position: relative;
+    overflow: hidden;
+  }
+  .concept-box::before {
+    content: '';
+    position: absolute;
+    top: -40px; right: -40px;
+    width: 200px; height: 200px;
+    background: radial-gradient(circle, rgba(233,69,96,0.15) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+  .concept-box h3 { font-size: 26px; font-weight: 900; color: var(--red); margin-bottom: 8px; }
+  .concept-box p { font-size: 15px; color: #a8b2d8; line-height: 1.8; }
+
+  /* ======= FUNNEL ======= */
+  .funnel { display: flex; flex-direction: column; align-items: center; gap: 0; margin: 24px 0; }
+  .funnel-step {
+    width: 100%;
+    max-width: 700px;
+    padding: 12px 24px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    position: relative;
+    margin-bottom: 2px;
+  }
+  .funnel-step::after {
+    content: '▼';
+    position: absolute;
+    bottom: -18px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 12px;
+    color: var(--text-sub);
+    z-index: 1;
+  }
+  .funnel-step:last-child::after { display: none; }
+  .funnel-step .icon { font-size: 22px; flex-shrink: 0; }
+  .funnel-step .label { font-weight: 700; font-size: 15px; flex: 1; }
+  .funnel-step .desc { font-size: 13px; color: var(--text-sub); }
+  .funnel-step.f1 { background: #dbeafe; border-left: 4px solid #3b82f6; }
+  .funnel-step.f2 { background: #d1fae5; border-left: 4px solid #10b981; }
+  .funnel-step.f3 { background: #fef3c7; border-left: 4px solid #f59e0b; }
+  .funnel-step.f4 { background: #ede9fe; border-left: 4px solid #8b5cf6; }
+  .funnel-step.f5 { background: #fee2e2; border-left: 4px solid var(--red); }
+
+  /* ======= Q THEME CARDS ======= */
+  .q-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 32px; }
+  .q-card {
+    border-radius: 12px;
+    padding: 20px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+  }
+  .q-card::before {
+    content: '';
+    position: absolute;
+    top: -20px; right: -20px;
+    width: 80px; height: 80px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 50%;
+  }
+  .q-card.q1 { background: linear-gradient(135deg, #3b82f6, #1d4ed8); }
+  .q-card.q2 { background: linear-gradient(135deg, #10b981, #047857); }
+  .q-card.q3 { background: linear-gradient(135deg, #f59e0b, #b45309); }
+  .q-card.q4 { background: linear-gradient(135deg, #8b5cf6, #5b21b6); }
+  .q-card .q-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; opacity: 0.8; }
+  .q-card .q-period { font-size: 13px; font-weight: 600; margin: 4px 0; opacity: 0.9; }
+  .q-card .q-theme { font-size: 16px; font-weight: 900; margin-bottom: 8px; }
+  .q-card .q-goal { font-size: 12px; opacity: 0.85; line-height: 1.6; }
+
+  /* ======= ANNUAL SCHEDULE TABLE ======= */
+  .schedule-wrap { overflow-x: auto; border-radius: 16px; box-shadow: 0 4px 24px rgba(0,0,0,0.08); }
+  .schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    font-size: 13px;
+  }
+  .schedule-table thead tr:first-child th {
+    background: var(--navy);
+    color: white;
+    padding: 14px 10px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 700;
+    border-right: 1px solid rgba(255,255,255,0.15);
+    white-space: nowrap;
+  }
+  .schedule-table thead tr:first-child th:first-child { border-radius: 16px 0 0 0; }
+  .schedule-table thead tr:first-child th:last-child { border-radius: 0 16px 0 0; }
+
+  .schedule-table thead tr.q-header th {
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 6px 10px;
+    text-align: center;
+    letter-spacing: 0.05em;
+  }
+  .q-header .q1-bg { background: #2563eb; }
+  .q-header .q2-bg { background: #059669; }
+  .q-header .q3-bg { background: #d97706; }
+  .q-header .q4-bg { background: #7c3aed; }
+
+  .schedule-table tbody tr { border-bottom: 1px solid var(--gray-mid); }
+  .schedule-table tbody tr:hover { background: #f8faff; }
+  .schedule-table td {
+    padding: 12px 10px;
+    vertical-align: top;
+    border-right: 1px solid var(--gray-mid);
+  }
+  .schedule-table td:first-child {
+    white-space: nowrap;
+    font-weight: 700;
+    font-size: 14px;
+    text-align: center;
+    color: var(--navy);
+    background: var(--gray);
+    min-width: 80px;
+  }
+  .row-theme { font-weight: 700; color: var(--navy); font-size: 13px; margin-bottom: 4px; }
+  .tag {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 10px;
+    margin: 2px 2px 2px 0;
+  }
+  .tag-tiktok { background: #1a1a1a; color: white; }
+  .tag-youtube { background: #ff0000; color: white; }
+  .tag-ig { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); color: white; }
+  .tag-threads { background: #1a1a1a; color: white; }
+  .tag-site { background: var(--navy); color: white; }
+  .tag-recruit { background: var(--red); color: white; }
+  .cell-content { font-size: 12px; color: var(--text-sub); line-height: 1.7; margin-top: 4px; }
+  .kpi-badge {
+    display: inline-block;
+    background: var(--gray);
+    border: 1px solid var(--gray-mid);
+    border-radius: 6px;
+    padding: 3px 8px;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 2px;
+  }
+  .kpi-badge.red { background: #fff0f2; border-color: #ffb3be; color: var(--red); }
+  .month-q1 td:first-child { border-left: 4px solid #3b82f6; }
+  .month-q2 td:first-child { border-left: 4px solid #10b981; }
+  .month-q3 td:first-child { border-left: 4px solid #f59e0b; }
+  .month-q4 td:first-child { border-left: 4px solid #8b5cf6; }
+
+  /* ======= SNS CARDS ======= */
+  .sns-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .sns-card {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    border-top: 4px solid;
+  }
+  .sns-card.tiktok { border-color: #1a1a1a; }
+  .sns-card.youtube { border-color: #ff0000; }
+  .sns-card.instagram { border-color: #e6683c; }
+  .sns-card.threads { border-color: #1a1a1a; }
+  .sns-card h3 { font-size: 17px; font-weight: 800; margin-bottom: 4px; }
+  .sns-card .role { font-size: 13px; color: var(--text-sub); margin-bottom: 12px; }
+  .sns-info { display: flex; flex-direction: column; gap: 6px; }
+  .sns-row { display: flex; gap: 8px; font-size: 13px; }
+  .sns-row .key { font-weight: 700; color: var(--navy); min-width: 80px; flex-shrink: 0; }
+  .sns-row .val { color: var(--text-sub); }
+  .pattern-list { margin-top: 12px; border-top: 1px solid var(--gray-mid); padding-top: 12px; }
+  .pattern-list .pt { font-size: 12px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+  .pattern-item {
+    display: flex; align-items: flex-start; gap: 6px; font-size: 12px;
+    color: var(--text-sub); margin-bottom: 4px; line-height: 1.5;
+  }
+  .pattern-item::before { content: '→'; color: var(--red); flex-shrink: 0; font-weight: 700; }
+
+  /* ======= KPI TABLE ======= */
+  .kpi-wrap { overflow-x: auto; border-radius: 16px; box-shadow: 0 4px 24px rgba(0,0,0,0.08); }
+  .kpi-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    font-size: 13px;
+  }
+  .kpi-table th {
+    background: var(--navy);
+    color: white;
+    padding: 12px 16px;
+    text-align: center;
+    font-weight: 700;
+    border-right: 1px solid rgba(255,255,255,0.15);
+    white-space: nowrap;
+  }
+  .kpi-table th:first-child { border-radius: 16px 0 0 0; text-align: left; }
+  .kpi-table th:last-child { border-radius: 0 16px 0 0; }
+  .kpi-table td {
+    padding: 11px 16px;
+    border-bottom: 1px solid var(--gray-mid);
+    border-right: 1px solid var(--gray-mid);
+    text-align: center;
+  }
+  .kpi-table td:first-child { text-align: left; font-weight: 600; }
+  .kpi-table tr:hover td { background: #f8faff; }
+  .kpi-table td.goal { font-weight: 900; color: var(--red); font-size: 15px; }
+  .kpi-table tr.cat-header td {
+    background: var(--gray);
+    font-weight: 800;
+    color: var(--navy);
+    font-size: 12px;
+    letter-spacing: 0.05em;
+    text-align: left;
+  }
+
+  /* ======= ROADMAP ======= */
+  .roadmap { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .rm-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    position: relative;
+    overflow: hidden;
+  }
+  .rm-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+  }
+  .rm-card.now::before { background: var(--red); }
+  .rm-card.next::before { background: #f59e0b; }
+  .rm-card.mid::before { background: #10b981; }
+  .rm-card.goal::before { background: var(--navy); }
+  .rm-phase { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; margin-bottom: 6px; }
+  .rm-card.now .rm-phase { color: var(--red); }
+  .rm-card.next .rm-phase { color: #d97706; }
+  .rm-card.mid .rm-phase { color: #059669; }
+  .rm-card.goal .rm-phase { color: var(--navy); }
+  .rm-period { font-size: 15px; font-weight: 900; color: var(--navy); margin-bottom: 12px; }
+  .rm-item { display: flex; gap: 8px; font-size: 12px; margin-bottom: 6px; line-height: 1.5; color: var(--text-sub); }
+  .rm-item::before { content: '✓'; flex-shrink: 0; font-weight: 700; }
+  .rm-card.now .rm-item::before { color: var(--red); }
+  .rm-card.next .rm-item::before { color: #d97706; }
+  .rm-card.mid .rm-item::before { color: #059669; }
+  .rm-card.goal .rm-item::before { color: var(--navy); }
+
+  /* ======= FOOTER ======= */
+  .page-footer {
+    background: var(--navy-light);
+    color: #8892b0;
+    text-align: center;
+    padding: 24px;
+    font-size: 13px;
+    margin-top: 48px;
+  }
+
+  /* ======= SECTION SPACING ======= */
+  .section { margin-bottom: 56px; }
+
+  @media (max-width: 768px) {
+    .hero { padding: 40px 24px; }
+    .hero h1 { font-size: 28px; }
+    .q-grid { grid-template-columns: repeat(2, 1fr); }
+    .sns-grid { grid-template-columns: 1fr; }
+    .roadmap { grid-template-columns: repeat(2, 1fr); }
+    .container { padding: 32px 16px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ======= HERO ======= -->
+<div class="hero">
+  <div class="hero-badge">2026.06 — 2027.05</div>
+  <h1>NewValleyグループ<br><span>年間採用広報戦略</span></h1>
+  <p class="hero-sub">認知拡大 × SNS強化 × 採用導線設計 — 12ヶ月完全ロードマップ</p>
+  <div class="hero-stats">
+    <div class="stat-card">
+      <div class="num">1万回</div>
+      <div class="label">動画再生数 目標（12ヶ月）</div>
+    </div>
+    <div class="stat-card">
+      <div class="num">150%</div>
+      <div class="label">採用数 前年比目標</div>
+    </div>
+    <div class="stat-card">
+      <div class="num">20%以下</div>
+      <div class="label">入社1年以内 離職率目標</div>
+    </div>
+    <div class="stat-card">
+      <div class="num">4媒体</div>
+      <div class="label">SNS同時運用</div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- ======= 01 コンセプト ======= -->
+  <div class="section">
+    <div class="section-title">
+      <div class="num">01</div>
+      <h2>戦略コンセプト</h2>
+      <div class="line"></div>
+    </div>
+
+    <div class="concept-box">
+      <h3>「知ってる法人から、選ばれる法人へ」</h3>
+      <p>単なる求人告知ではなく、法人のミッション・現場のリアル・働く人の想いを継続発信することで、<br>地域における認知と信頼を積み上げ、「ここで働きたい」と思われる法人になる。</p>
+    </div>
+
+    <div class="funnel">
+      <div class="funnel-step f1">
+        <div class="icon">📣</div>
+        <div class="label">認知</div>
+        <div class="desc">TikTok・YouTube で地域住民・潜在求職者が「知る」</div>
+      </div>
+      <div style="height:20px"></div>
+      <div class="funnel-step f2">
+        <div class="icon">❤️</div>
+        <div class="label">共感</div>
+        <div class="desc">Instagram・Threads でフォロワーが「好きになる」</div>
+      </div>
+      <div style="height:20px"></div>
+      <div class="funnel-step f3">
+        <div class="icon">🔒</div>
+        <div class="label">信頼</div>
+        <div class="desc">採用サイト・YouTube で転職検討者が「信頼する」</div>
+      </div>
+      <div style="height:20px"></div>
+      <div class="funnel-step f4">
+        <div class="icon">🚀</div>
+        <div class="label">行動</div>
+        <div class="desc">LINE・見学申込 で求職者が「動く」</div>
+      </div>
+      <div style="height:20px"></div>
+      <div class="funnel-step f5">
+        <div class="icon">🎯</div>
+        <div class="label">採用・定着</div>
+        <div class="desc">「ここで働きたい」と思って入社する人材が増え、定着率も向上する</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= 02 四半期テーマ ======= -->
+  <div class="section">
+    <div class="section-title">
+      <div class="num">02</div>
+      <h2>四半期別 重点テーマ</h2>
+      <div class="line"></div>
+    </div>
+
+    <div class="q-grid">
+      <div class="q-card q1">
+        <div class="q-label">Q1</div>
+        <div class="q-period">2026年 6〜8月</div>
+        <div class="q-theme">基盤構築・認知拡大</div>
+        <div class="q-goal">SNS開設、採用サイト整備、コンテンツ制作の型を確立する。発信の仕組みをゼロから立ち上げる3ヶ月。</div>
+      </div>
+      <div class="q-card q2">
+        <div class="q-label">Q2</div>
+        <div class="q-period">2026年 9〜11月</div>
+        <div class="q-theme">採用本番・共感醸成</div>
+        <div class="q-goal">秋採用本番。職員ストーリー強化・見学会告知。「知っている」から「応募したい」へ転換する3ヶ月。</div>
+      </div>
+      <div class="q-card q3">
+        <div class="q-label">Q3</div>
+        <div class="q-period">2026年 12〜2月</div>
+        <div class="q-theme">ブランド強化・来期準備</div>
+        <div class="q-goal">理念浸透・1年の振り返り発信。卒業シーズン前の種まき。来期採用に向けた基盤を固める3ヶ月。</div>
+      </div>
+      <div class="q-card q4">
+        <div class="q-label">Q4</div>
+        <div class="q-period">2027年 3〜5月</div>
+        <div class="q-theme">春採用・地域認知ピーク</div>
+        <div class="q-goal">新卒・異業種転職層へのリーチ強化。1年間の発信の集大成として採用数最大化を目指す3ヶ月。</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= 03 年間スケジュール表 ======= -->
+  <div class="section">
+    <div class="section-title">
+      <div class="num">03</div>
+      <h2>年間スケジュール表</h2>
+      <div class="line"></div>
+    </div>
+
+    <div class="schedule-wrap">
+      <table class="schedule-table">
+        <thead>
+          <tr>
+            <th rowspan="2" style="min-width:80px">月</th>
+            <th rowspan="2" style="min-width:140px">重点テーマ</th>
+            <th colspan="4" style="background:#1e3a5f;">コンテンツ（媒体別）</th>
+            <th rowspan="2" style="min-width:140px">採用アクション</th>
+            <th rowspan="2" style="min-width:120px">月次KPI目標</th>
+          </tr>
+          <tr class="q-header">
+            <th class="q1-bg" style="min-width:120px">TikTok</th>
+            <th class="q1-bg" style="min-width:120px">YouTube</th>
+            <th class="q2-bg" style="min-width:120px">Instagram</th>
+            <th class="q3-bg" style="min-width:120px">Threads</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- 6月 -->
+          <tr class="month-q1">
+            <td>6月<br><small style="color:#3b82f6;font-weight:600;">Q1</small></td>
+            <td>
+              <div class="row-theme">基盤整備・発信開始</div>
+              <div class="cell-content">SNS開設・法人の顔づくり</div>
+            </td>
+            <td>
+              <div class="cell-content">・法人紹介15秒<br>・職員自己紹介×3本<br>・福祉あるある①</div>
+            </td>
+            <td>
+              <div class="cell-content">・法人紹介フル版（3分）<br>・理事長メッセージ</div>
+            </td>
+            <td>
+              <div class="cell-content">・プロフィール整備<br>・職員写真フィード開始</div>
+            </td>
+            <td>
+              <div class="cell-content">・毎朝投稿スタート<br>・理事長の想い①</div>
+            </td>
+            <td>
+              <div class="cell-content">・SNS全アカウント開設<br>・Googleビジネス最新化<br>・LINE公式開設</div>
+            </td>
+            <td>
+              <span class="kpi-badge">TikTok 300再生</span><br>
+              <span class="kpi-badge">フォロワー 50</span>
+            </td>
+          </tr>
+
+          <!-- 7月 -->
+          <tr class="month-q1">
+            <td>7月<br><small style="color:#3b82f6;font-weight:600;">Q1</small></td>
+            <td>
+              <div class="row-theme">現場の「日常」発信</div>
+              <div class="cell-content">リアルな働く姿を見せる</div>
+            </td>
+            <td>
+              <div class="cell-content">・1日密着①放デイ編<br>・福祉あるある②③<br>・給料ぶっちゃけ系①</div>
+            </td>
+            <td>
+              <div class="cell-content">・現場密着フル版（5分）<br>・職員インタビュー①</div>
+            </td>
+            <td>
+              <div class="cell-content">・現場の1コマ 週2本<br>・リール：あるある系</div>
+            </td>
+            <td>
+              <div class="cell-content">・「今日の現場」毎日投稿<br>・なぜこの仕事を？</div>
+            </td>
+            <td>
+              <div class="cell-content">・採用サイト公開<br>・「1日の流れ」ページ追加</div>
+            </td>
+            <td>
+              <span class="kpi-badge">TikTok 1,000再生</span><br>
+              <span class="kpi-badge">サイト月200PV</span>
+            </td>
+          </tr>
+
+          <!-- 8月 -->
+          <tr class="month-q1">
+            <td>8月<br><small style="color:#3b82f6;font-weight:600;">Q1</small></td>
+            <td>
+              <div class="row-theme">「働く理由」訴求</div>
+              <div class="cell-content">感情に訴えるコンテンツ強化</div>
+            </td>
+            <td>
+              <div class="cell-content">・なぜこの仕事？15秒×3<br>・感動シーン切り抜き①<br>・福祉あるある④</div>
+            </td>
+            <td>
+              <div class="cell-content">・職員インタビュー②<br>・管理者インタビュー①</div>
+            </td>
+            <td>
+              <div class="cell-content">・職員紹介フィード×4<br>・リール：働く理由系</div>
+            </td>
+            <td>
+              <div class="cell-content">・管理者の本音投稿<br>・採用Q&Aシリーズ開始</div>
+            </td>
+            <td>
+              <div class="cell-content">・求人媒体連携開始<br>・見学申込フォーム改善</div>
+            </td>
+            <td>
+              <span class="kpi-badge">TikTok 3,000再生</span><br>
+              <span class="kpi-badge red">見学申込 月2件</span>
+            </td>
+          </tr>
+
+          <!-- 9月 -->
+          <tr class="month-q2">
+            <td>9月<br><small style="color:#10b981;font-weight:600;">Q2</small></td>
+            <td>
+              <div class="row-theme">秋採用本番</div>
+              <div class="cell-content">応募導線を全力で強化</div>
+            </td>
+            <td>
+              <div class="cell-content">・給料ぶっちゃけ系②<br>・1日密着②訪問介護編<br>・理事長本音トーク①</div>
+            </td>
+            <td>
+              <div class="cell-content">・管理者インタビュー②<br>・見学レポート動画</div>
+            </td>
+            <td>
+              <div class="cell-content">・見学会告知<br>・採用情報フィード強化</div>
+            </td>
+            <td>
+              <div class="cell-content">・採用シーズン告知<br>・職場の雰囲気投稿</div>
+            </td>
+            <td>
+              <div class="cell-content">・見学会・説明会の開催<br>・LP（求人ページ）改善</div>
+            </td>
+            <td>
+              <span class="kpi-badge">TikTok 5,000再生</span><br>
+              <span class="kpi-badge red">見学申込 月5件</span><br>
+              <span class="kpi-badge red">応募 月5件</span>
+            </td>
+          </tr>
+
+          <!-- 10月 -->
+          <tr class="month-q2">
+            <td>10月<br><small style="color:#10b981;font-weight:600;">Q2</small></td>
+            <td>
+              <div class="row-theme">事業別魅力発信</div>
+              <div class="cell-content">各サービスの強みを深掘り</div>
+            </td>
+            <td>
+              <div class="cell-content">・放デイの仕事 解説系<br>・就労支援の仕事 紹介<br>・福祉あるある⑤⑥</div>
+            </td>
+            <td>
+              <div class="cell-content">・事業別紹介動画 3本<br>（放デイ・訪介・就労）</div>
+            </td>
+            <td>
+              <div class="cell-content">・事業別写真フィード<br>・保護者向け活動紹介</div>
+            </td>
+            <td>
+              <div class="cell-content">・各事業の「やりがい」<br>・未経験入社の体験談</div>
+            </td>
+            <td>
+              <div class="cell-content">・採用サイト事業別ページ完成<br>・応募導線の最終確認</div>
+            </td>
+            <td>
+              <span class="kpi-badge red">応募 月8件</span><br>
+              <span class="kpi-badge">IG フォロワー 400</span>
+            </td>
+          </tr>
+
+          <!-- 11月 -->
+          <tr class="month-q2">
+            <td>11月<br><small style="color:#10b981;font-weight:600;">Q2</small></td>
+            <td>
+              <div class="row-theme">地域とのつながり</div>
+              <div class="cell-content">保護者・地域住民への認知</div>
+            </td>
+            <td>
+              <div class="cell-content">・保護者の声（許諾済）<br>・地域イベント報告<br>・感動シーン切り抜き②</div>
+            </td>
+            <td>
+              <div class="cell-content">・保護者インタビュー<br>・地域連携 紹介動画</div>
+            </td>
+            <td>
+              <div class="cell-content">・地域イベント写真投稿<br>・保護者からのメッセージ</div>
+            </td>
+            <td>
+              <div class="cell-content">・地域への感謝投稿<br>・保護者に届ける情報</div>
+            </td>
+            <td>
+              <div class="cell-content">・内定者フォロー開始<br>・来期採用計画の作成</div>
+            </td>
+            <td>
+              <span class="kpi-badge red">内定承諾 累計5名</span><br>
+              <span class="kpi-badge">LINE登録 月10件</span>
+            </td>
+          </tr>
+
+          <!-- 12月 -->
+          <tr class="month-q3">
+            <td>12月<br><small style="color:#f59e0b;font-weight:600;">Q3</small></td>
+            <td>
+              <div class="row-theme">年末振り返り・理念強化</div>
+              <div class="cell-content">2026年の集大成コンテンツ</div>
+            </td>
+            <td>
+              <div class="cell-content">・2026年総集編<br>・職員のベストシーン集<br>・理事長 年末メッセージ</div>
+            </td>
+            <td>
+              <div class="cell-content">・「この1年のNewValley」<br>　総集編（10分）</div>
+            </td>
+            <td>
+              <div class="cell-content">・年間ハイライト投稿<br>・職員からの1年コメント</div>
+            </td>
+            <td>
+              <div class="cell-content">・理事長の1年振り返り<br>・来年の展望投稿</div>
+            </td>
+            <td>
+              <div class="cell-content">・来期採用計画の告知<br>・求人票（来春向け）の公開</div>
+            </td>
+            <td>
+              <span class="kpi-badge">TikTok 平均7,000再生</span><br>
+              <span class="kpi-badge">サイト月500PV</span>
+            </td>
+          </tr>
+
+          <!-- 1月 -->
+          <tr class="month-q3">
+            <td>1月<br><small style="color:#f59e0b;font-weight:600;">Q3</small></td>
+            <td>
+              <div class="row-theme">新年・リスタート</div>
+              <div class="cell-content">転職検討者が動く時期に照準</div>
+            </td>
+            <td>
+              <div class="cell-content">・新年「今年こそ転職」系<br>・理事長2027年の目標<br>・未経験入社 体験談</div>
+            </td>
+            <td>
+              <div class="cell-content">・新年メッセージ動画<br>・職員インタビュー③</div>
+            </td>
+            <td>
+              <div class="cell-content">・新年フィード<br>・求人告知リール</div>
+            </td>
+            <td>
+              <div class="cell-content">・新年の抱負投稿<br>・求人情報の拡散</div>
+            </td>
+            <td>
+              <div class="cell-content">・新卒向けインターン告知<br>・春採用求人票公開</div>
+            </td>
+            <td>
+              <span class="kpi-badge red">見学申込 月5件</span><br>
+              <span class="kpi-badge">応募 月8件</span>
+            </td>
+          </tr>
+
+          <!-- 2月 -->
+          <tr class="month-q3">
+            <td>2月<br><small style="color:#f59e0b;font-weight:600;">Q3</small></td>
+            <td>
+              <div class="row-theme">教育事業フィーチャー</div>
+              <div class="cell-content">リフルカレッジを前面に出す</div>
+            </td>
+            <td>
+              <div class="cell-content">・リフルカレッジ体験紹介<br>・教育事業のやりがい<br>・新規事業ティザー①</div>
+            </td>
+            <td>
+              <div class="cell-content">・リフルカレッジ詳細説明<br>　（カリキュラム紹介）</div>
+            </td>
+            <td>
+              <div class="cell-content">・教育事業ビジュアル<br>・スタッフ紹介</div>
+            </td>
+            <td>
+              <div class="cell-content">・教育への想いを語る<br>・新規事業予告投稿</div>
+            </td>
+            <td>
+              <div class="cell-content">・来期採用サイト更新<br>・学校・専門学校への連携</div>
+            </td>
+            <td>
+              <span class="kpi-badge">IG フォロワー 1,000</span><br>
+              <span class="kpi-badge">YT 登録者 300</span>
+            </td>
+          </tr>
+
+          <!-- 3月 -->
+          <tr class="month-q4">
+            <td>3月<br><small style="color:#8b5cf6;font-weight:600;">Q4</small></td>
+            <td>
+              <div class="row-theme">春採用ピーク①</div>
+              <div class="cell-content">新卒・転職者の動く季節</div>
+            </td>
+            <td>
+              <div class="cell-content">・「新卒で福祉へ」シリーズ<br>・入社決意ストーリー<br>・給料ぶっちゃけ系③</div>
+            </td>
+            <td>
+              <div class="cell-content">・新職員 入社ドキュメント<br>・合同説明会レポート</div>
+            </td>
+            <td>
+              <div class="cell-content">・春採用告知リール<br>・入社式・歓迎投稿</div>
+            </td>
+            <td>
+              <div class="cell-content">・春採用お知らせ<br>・新しい仲間への投稿</div>
+            </td>
+            <td>
+              <div class="cell-content">・合同説明会への参加<br>・学校連携・訪問</div>
+            </td>
+            <td>
+              <span class="kpi-badge red">応募 月15件</span><br>
+              <span class="kpi-badge red">見学申込 月8件</span>
+            </td>
+          </tr>
+
+          <!-- 4月 -->
+          <tr class="month-q4">
+            <td>4月<br><small style="color:#8b5cf6;font-weight:600;">Q4</small></td>
+            <td>
+              <div class="row-theme">春採用ピーク②・新体制</div>
+              <div class="cell-content">新職員の入社コンテンツ</div>
+            </td>
+            <td>
+              <div class="cell-content">・入社初日密着<br>・「1ヶ月後の正直な感想」<br>・先輩からのメッセージ</div>
+            </td>
+            <td>
+              <div class="cell-content">・新職員密着<br>　「入社1ヶ月リアル」</div>
+            </td>
+            <td>
+              <div class="cell-content">・歓迎会・チーム紹介<br>・新職員の自己紹介</div>
+            </td>
+            <td>
+              <div class="cell-content">・新チームへの想い<br>・歓迎メッセージ</div>
+            </td>
+            <td>
+              <div class="cell-content">・内定者フォロー強化<br>・定着支援プログラム開始</div>
+            </td>
+            <td>
+              <span class="kpi-badge red">採用累計 目標達成確認</span><br>
+              <span class="kpi-badge">TikTok 10,000再生</span>
+            </td>
+          </tr>
+
+          <!-- 5月 -->
+          <tr class="month-q4">
+            <td>5月<br><small style="color:#8b5cf6;font-weight:600;">Q4</small></td>
+            <td>
+              <div class="row-theme">1年の成果発信・次年度へ</div>
+              <div class="cell-content">戦略の評価と次フェーズへ</div>
+            </td>
+            <td>
+              <div class="cell-content">・「1年後の私」成長記録<br>・法人1周年（PR）企画<br>・次年度予告コンテンツ</div>
+            </td>
+            <td>
+              <div class="cell-content">・1年間の軌跡まとめ<br>・職員成長インタビュー</div>
+            </td>
+            <td>
+              <div class="cell-content">・1年間のハイライト<br>・次年度への抱負</div>
+            </td>
+            <td>
+              <div class="cell-content">・1年の振り返り投稿<br>・フォロワーへの感謝</div>
+            </td>
+            <td>
+              <div class="cell-content">・全KPI集計・経営報告<br>・次年度戦略の策定開始</div>
+            </td>
+            <td>
+              <span class="kpi-badge red">年間採用 前年比150%</span><br>
+              <span class="kpi-badge red">離職率 20%以下</span>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ======= 04 SNS戦略 ======= -->
+  <div class="section">
+    <div class="section-title">
+      <div class="num">04</div>
+      <h2>SNS媒体別 戦略</h2>
+      <div class="line"></div>
+    </div>
+    <div class="sns-grid">
+      <div class="sns-card tiktok">
+        <h3>TikTok</h3>
+        <div class="role">新規リーチ・認知拡大の最前線</div>
+        <div class="sns-info">
+          <div class="sns-row"><span class="key">ターゲット</span><span class="val">18〜35歳・転職検討層・保護者</span></div>
+          <div class="sns-row"><span class="key">投稿頻度</span><span class="val">週3〜4本（週3本を死守）</span></div>
+          <div class="sns-row"><span class="key">動画尺</span><span class="val">30〜90秒</span></div>
+          <div class="sns-row"><span class="key">投稿時間</span><span class="val">平日12時・19〜21時 / 週末10時・20時</span></div>
+          <div class="sns-row"><span class="key">12ヶ月KPI</span><span class="val" style="color:var(--red);font-weight:700;">平均再生数 10,000回 / フォロワー3,000</span></div>
+        </div>
+        <div class="pattern-list">
+          <div class="pt">1万再生を出すコンテンツパターン</div>
+          <div class="pattern-item">「福祉あるある」系 — 共感・拡散されやすい。毎週1本のレギュラー枠</div>
+          <div class="pattern-item">「1日密着ドキュメント」— 職員のリアルな日常。求職者が最も見たい内容</div>
+          <div class="pattern-item">「給料・待遇ぶっちゃけ」— 数字で示す。転職検討層が最も反応する</div>
+          <div class="pattern-item">「感動シーン切り抜き」— 感情を動かす。保護者・地域住民への認知に効果的</div>
+          <div class="pattern-item">「理事長・管理者の本音」— 経営者の顔が見える法人は信頼される</div>
+        </div>
+      </div>
+
+      <div class="sns-card youtube">
+        <h3>YouTube</h3>
+        <div class="role">深い共感・信頼構築・検索流入源</div>
+        <div class="sns-info">
+          <div class="sns-row"><span class="key">ターゲット</span><span class="val">本気の転職検討者・保護者・地域関係者</span></div>
+          <div class="sns-row"><span class="key">投稿頻度</span><span class="val">月2〜4本</span></div>
+          <div class="sns-row"><span class="key">動画尺</span><span class="val">5〜10分（TikTok素材の長尺版）</span></div>
+          <div class="sns-row"><span class="key">SEO</span><span class="val">「地域名＋職種＋転職」キーワードをタイトルに</span></div>
+          <div class="sns-row"><span class="key">12ヶ月KPI</span><span class="val" style="color:#ff0000;font-weight:700;">登録者500 / 動画平均視聴時間3分以上</span></div>
+        </div>
+        <div class="pattern-list">
+          <div class="pt">チャンネル プレイリスト構成</div>
+          <div class="pattern-item">【法人紹介】NewValleyってどんな会社？</div>
+          <div class="pattern-item">【職員インタビュー】働く人のリアル</div>
+          <div class="pattern-item">【現場密着】1日のお仕事に密着</div>
+          <div class="pattern-item">【理事長チャンネル】代表からのメッセージ</div>
+          <div class="pattern-item">【リフルカレッジ】教育事業紹介</div>
+        </div>
+      </div>
+
+      <div class="sns-card instagram">
+        <h3>Instagram</h3>
+        <div class="role">職場の雰囲気・職員の人柄を伝える「法人の顔」</div>
+        <div class="sns-info">
+          <div class="sns-row"><span class="key">ターゲット</span><span class="val">20〜40代女性・福祉転職検討層</span></div>
+          <div class="sns-row"><span class="key">投稿頻度</span><span class="val">フィード週2本 ＋ リール週2本 ＋ ストーリーズ毎日</span></div>
+          <div class="sns-row"><span class="key">デザイン</span><span class="val">法人カラーで統一感あるフィードを維持</span></div>
+          <div class="sns-row"><span class="key">ハッシュタグ</span><span class="val">地域名＋職種（例：#大阪放課後デイ）で検索流入</span></div>
+          <div class="sns-row"><span class="key">12ヶ月KPI</span><span class="val" style="color:#e6683c;font-weight:700;">フォロワー1,500 / 週リーチ8,000</span></div>
+        </div>
+        <div class="pattern-list">
+          <div class="pt">週次投稿テンプレート</div>
+          <div class="pattern-item">月：職員紹介 or 現場の1シーン（フィード）</div>
+          <div class="pattern-item">水：リール「福祉あるある or 業務紹介」30秒</div>
+          <div class="pattern-item">金：採用・見学情報 or 法人の取り組み（フィード）</div>
+          <div class="pattern-item">土：リール「職員インタビュー切り抜き」</div>
+          <div class="pattern-item">毎日：ストーリーズ（当日の現場・Q&A・アンケート）</div>
+        </div>
+      </div>
+
+      <div class="sns-card threads">
+        <h3>Threads</h3>
+        <div class="role">経営者・管理者の「人間性」と「理念」を届けるテキスト媒体</div>
+        <div class="sns-info">
+          <div class="sns-row"><span class="key">ターゲット</span><span class="val">転職検討中の社会人・業界関心層</span></div>
+          <div class="sns-row"><span class="key">投稿頻度</span><span class="val">1日1〜2投稿（朝 or 夜）</span></div>
+          <div class="sns-row"><span class="key">投稿者</span><span class="val">理事長・管理者の名義で（広報が代筆OK）</span></div>
+          <div class="sns-row"><span class="key">特徴</span><span class="val">「うちの法人では〇〇してます」の裏側公開投稿が拡散されやすい</span></div>
+          <div class="sns-row"><span class="key">12ヶ月KPI</span><span class="val" style="color:#1a1a1a;font-weight:700;">フォロワー800 / 投稿平均いいね50以上</span></div>
+        </div>
+        <div class="pattern-list">
+          <div class="pt">コンテンツ4軸</div>
+          <div class="pattern-item">①理事長の想い・ビジョン</div>
+          <div class="pattern-item">②現場あるある・気づきの共有</div>
+          <div class="pattern-item">③採用Q&A（「残業はありますか？」等）</div>
+          <div class="pattern-item">④業界の話題への意見・コメント</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= 05 KPI ======= -->
+  <div class="section">
+    <div class="section-title">
+      <div class="num">05</div>
+      <h2>KPI数値目標</h2>
+      <div class="line"></div>
+    </div>
+    <div class="kpi-wrap">
+      <table class="kpi-table">
+        <thead>
+          <tr>
+            <th>指標</th>
+            <th>計測ツール</th>
+            <th>3ヶ月後<br>（9月）</th>
+            <th>6ヶ月後<br>（12月）</th>
+            <th>12ヶ月後<br>（5月）目標</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="cat-header"><td colspan="5">SNS・コンテンツ指標</td></tr>
+          <tr><td>TikTok 動画平均再生数</td><td>TikTokアナリティクス</td><td>1,000回</td><td>5,000回</td><td class="goal">10,000回</td></tr>
+          <tr><td>TikTok フォロワー数</td><td>TikTokアナリティクス</td><td>300</td><td>1,000</td><td class="goal">3,000</td></tr>
+          <tr><td>Instagram フォロワー数</td><td>Instagramインサイト</td><td>200</td><td>500</td><td class="goal">1,500</td></tr>
+          <tr><td>Instagram 週間リーチ数</td><td>Instagramインサイト</td><td>500</td><td>2,000</td><td class="goal">8,000</td></tr>
+          <tr><td>YouTube チャンネル登録者</td><td>YouTubeアナリティクス</td><td>50</td><td>200</td><td class="goal">500</td></tr>
+          <tr><td>Threads フォロワー数</td><td>Threadsアナリティクス</td><td>100</td><td>400</td><td class="goal">800</td></tr>
+
+          <tr class="cat-header"><td colspan="5">サイト・認知指標</td></tr>
+          <tr><td>採用サイト 月間訪問者数</td><td>Google Analytics</td><td>200</td><td>500</td><td class="goal">2,000</td></tr>
+          <tr><td>採用サイト 平均滞在時間</td><td>Google Analytics</td><td>1分</td><td>2分</td><td class="goal">3分以上</td></tr>
+          <tr><td>Googleビジネス 月間表示回数</td><td>Googleビジネス管理画面</td><td>500</td><td>1,500</td><td class="goal">5,000</td></tr>
+
+          <tr class="cat-header"><td colspan="5">採用行動・成果指標</td></tr>
+          <tr><td>月間 見学申込数</td><td>管理スプレッドシート</td><td>2件</td><td>5件</td><td class="goal">8件</td></tr>
+          <tr><td>月間 エントリー数</td><td>管理スプレッドシート</td><td>3件</td><td>8件</td><td class="goal">15件</td></tr>
+          <tr><td>LINE公式 登録者数（累計）</td><td>LINE公式管理画面</td><td>30</td><td>100</td><td class="goal">300</td></tr>
+          <tr><td>年間採用数</td><td>HR台帳</td><td>—</td><td>—</td><td class="goal">前年比150%</td></tr>
+
+          <tr class="cat-header"><td colspan="5">定着指標</td></tr>
+          <tr><td>入社1年以内 離職率</td><td>HR台帳</td><td>—</td><td>—</td><td class="goal">20%以下</td></tr>
+          <tr><td>友人・知人紹介 採用比率</td><td>採用管理シート</td><td>—</td><td>—</td><td class="goal">20%以上</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ======= 06 ロードマップ ======= -->
+  <div class="section">
+    <div class="section-title">
+      <div class="num">06</div>
+      <h2>実行ロードマップ</h2>
+      <div class="line"></div>
+    </div>
+    <div class="roadmap">
+      <div class="rm-card now">
+        <div class="rm-phase">TODAY — 今月</div>
+        <div class="rm-period">2026年6月<br>スタート</div>
+        <div class="rm-item">SNS全アカウント開設・プロフィール整備</div>
+        <div class="rm-item">Googleビジネスプロフィール最新化</div>
+        <div class="rm-item">法人紹介動画（3分）撮影・YouTube公開</div>
+        <div class="rm-item">TikTok初投稿5本公開</div>
+        <div class="rm-item">LINE公式アカウント開設</div>
+        <div class="rm-item">KPI管理スプレッドシート作成</div>
+      </div>
+      <div class="rm-card next">
+        <div class="rm-phase">NEXT — 来月</div>
+        <div class="rm-period">2026年7月<br>軌道に乗せる</div>
+        <div class="rm-item">職員インタビュー①②撮影・公開</div>
+        <div class="rm-item">TikTok週3本ペースに定着</div>
+        <div class="rm-item">採用サイト「1日の流れ」ページ公開</div>
+        <div class="rm-item">Google Analytics設置・計測開始</div>
+        <div class="rm-item">初月KPI振り返り・コンテンツ改善</div>
+      </div>
+      <div class="rm-card mid">
+        <div class="rm-phase">MID — 半年後</div>
+        <div class="rm-period">2026年12月<br>仕組みが回る</div>
+        <div class="rm-item">TikTok平均5,000再生以上が安定</div>
+        <div class="rm-item">バズ動画（1万再生）が1本以上誕生</div>
+        <div class="rm-item">YouTube動画10本以上公開</div>
+        <div class="rm-item">月3〜5件の見学申込が入っている</div>
+        <div class="rm-item">コンテンツ制作の型が完全に確立</div>
+        <div class="rm-item">「動画見て来ました」の声が出始める</div>
+      </div>
+      <div class="rm-card goal">
+        <div class="rm-phase">GOAL — 1年後</div>
+        <div class="rm-period">2027年5月<br>選ばれる法人へ</div>
+        <div class="rm-item">TikTok平均10,000再生以上を継続</div>
+        <div class="rm-item">年間採用数 前年比150%達成</div>
+        <div class="rm-item">入社1年以内離職率 20%以下</div>
+        <div class="rm-item">求人媒体費用が前年比削減</div>
+        <div class="rm-item">紹介採用が全体の20%以上を占める</div>
+        <div class="rm-item">地域で「NewValleyを知っている」が広がる</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="page-footer">
+  NewValleyグループ 採用・広報・ブランディング部門 ｜ 2026年6月策定
+</div>
+
+</body>
+</html>
